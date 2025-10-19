@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 04:18:13 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/16 05:16:59 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/17 21:38:25 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,15 +42,15 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 
 // int	main(void)
 // {
-// 	char dest[6] = "01234";
-// 	char src[6] = "abcdef";
-// 	int	n = 4;
+// 	char	dest[6] = "01234";
+// 	char	src[6] = "abcdef";
+// 	int		n;
+// 	char	buffer[20] = "abcdefghij";
+
+// 	n = 4;
 // 	ft_memmove(dest, src, n);
 // 	printf("%s\n", dest);
-
-// 	char buffer[20] = "abcdefghij";
 // 	ft_memmove(&buffer[5], &buffer[0], 4);
 // 	printf("%s\n", buffer);
-
 // 	return (0);
 // }
