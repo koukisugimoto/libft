@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 04:18:13 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/17 21:38:25 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/19 17:46:35 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,11 +14,11 @@
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	char		*d_cpy;
-	const char	*s_cpy;
+	unsigned char		*d_cpy;
+	unsigned const char	*s_cpy;
 
-	d_cpy = (char *)dest;
-	s_cpy = (char *)src;
+	d_cpy = (unsigned char *)dest;
+	s_cpy = (unsigned char *)src;
 	if (d_cpy == s_cpy || n == 0)
 		return (dest);
 	if (d_cpy == NULL && s_cpy == NULL)
@@ -30,8 +30,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	else
 	{
-		d_cpy = (char *)dest + n - 1;
-		s_cpy = (char *)src + n - 1;
+		d_cpy = (unsigned char *)dest + n - 1;
+		s_cpy = (unsigned char *)src + n - 1;
 		while (n--)
 			*d_cpy-- = *s_cpy--;
 	}

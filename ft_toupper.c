@@ -6,15 +6,18 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 19:25:47 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/17 21:38:11 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/20 01:40:11 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_toupper(int c)
 {
-	if ('a' < c && c < 'z')
-		c = c - ('a' - 'A');
-	return (c);
+	unsigned char	u_c;
+
+	u_c = (unsigned char)c;
+	if ('a' < u_c && u_c < 'z')
+		u_c = u_c - ('a' - 'A');
+	return ((int)u_c);
 }
 
 // #include <stdio.h>

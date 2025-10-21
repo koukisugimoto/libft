@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 16:13:42 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/19 16:42:52 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/19 18:03:53 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,16 +28,16 @@ char	*ft_strrchr(const char *str, int c)
 	return (last_found);
 }
 
-#include <stdio.h>
-#include <string.h>
+// #include <stdio.h>
+// #include <string.h>
 
-int	main(void)
-{
-	char	str1[] = "abcdcef";
-	char	str2[] = "abcdcef";
-	char	c;
+// int	main(void)
+// {
+// 	char	str1[] = "abcdcef";
+// 	char	str2[] = "abcdcef";
+// 	char	c;
 
-	c = 'c';
-	printf("%s\n", ft_strrchr(str1, c));
-	printf("%s\n", strrchr(str2, c));
-}
+// 	c = 'c';
+// 	printf("%s\n", ft_strrchr(str1, c));
+// 	printf("%s\n", strrchr(str2, c));
+// }

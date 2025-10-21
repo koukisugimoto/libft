@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 05:21:33 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/17 18:24:43 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/20 21:11:24 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,10 +30,13 @@ size_t	ft_strlcpy(char *dest, const char *str, size_t size)
 }
 
 // #include <stdio.h>
-// int main(void)
-// {
-// 	char dest[10] = "";
-// 	char str[] = "abcde";
 
-// 	printf("%zd", ft_strlcpy(dest, str, 3));
+// int	main(void)
+// {
+// 	char	dest[10] = "";
+// 	char	str[] = "abcde";
+
+// 	// printf("%zd", ft_strlcpy(dest, str, 3));
+// 	ft_strlcpy(dest, str, 3);
+// 	printf("%s", dest);
 // }

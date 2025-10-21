@@ -6,30 +6,33 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 21:38:57 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/17 21:39:48 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/20 01:39:55 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_tolower(int c)
 {
-	if ('A' < c && c < 'Z')
-		c = c + ('a' - 'A');
-	return (c);
+	unsigned char	u_c;
+
+	u_c = (unsigned char)c;
+	if ('A' < u_c && u_c < 'Z')
+		u_c = u_c + ('a' - 'A');
+	return ((int)u_c);
 }
 
-#include <stdio.h>
+// #include <stdio.h>
 
-int	main(void)
-{
-	char	c;
-	int		i;
+// int	main(void)
+// {
+// 	char	c;
+// 	int		i;
 
-	c = 'c';
-	printf("%c\n", ft_tolower(c));
-	c = 'C';
-	printf("%c\n", ft_tolower(c));
-	c = '4';
-	printf("%c\n", ft_tolower(c));
-	i = 30;
-	printf("%d\n", ft_tolower(i));
-}
+// 	c = 'c';
+// 	printf("%c\n", ft_tolower(c));
+// 	c = 'C';
+// 	printf("%c\n", ft_tolower(c));
+// 	c = '4';
+// 	printf("%c\n", ft_tolower(c));
+// 	i = 30;
+// 	printf("%d\n", ft_tolower(i));
+// }

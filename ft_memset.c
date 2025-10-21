@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 03:04:26 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/17 18:24:25 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/19 17:43:38 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 void	*ft_memset(void *s, int c, size_t n)
 {
-	char	*s_cpy;
+	unsigned char	*s_cpy;
 
-	s_cpy = (char *)s;
+	s_cpy = (unsigned char *)s;
 	while (n--)
 		*s_cpy++ = c;
 	return (s);
