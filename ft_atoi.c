@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 23:13:39 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/20 01:33:33 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/22 04:45:07 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,11 +36,11 @@ int	ft_atoi(const char *nptr)
 	return (res);
 }
 
-#include <stdio.h>
+// #include <stdio.h>
 
-int	main(void)
-{
-	char	str[] = "+123a4a";
+// int	main(void)
+// {
+// 	char	str[] = "+123a4a";
 
-	printf("%d", ft_atoi(str));
-}
+// 	printf("%d", ft_atoi(str));
+// }

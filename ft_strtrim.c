@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:09:31 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/21 23:14:47 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/22 00:48:35 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,35 +28,35 @@ int	judge_is_set(char const c, char const *set)
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	char	*trimed;
-	char	*s1_cpy;
-	size_t	s1_len;
-	size_t	trimed_len;
+	size_t	i;
+	size_t	j;
+	size_t	k;
 
-	s1_len = ft_strlen(s1);
-	trimed_len = (s1_len - (ft_strlen(set)));
-	trimed = (char *)malloc(sizeof(char) * (trimed_len + 1));
-	while (judge_is_set(*s1_cpy, set))
-		s1_cpy++;
-	*trimed = *s1_cpy;
-	while (*s1_cpy)
-		s1++;
-	s1_cpy = (char *)s1;
-	while ((judge_is_set(*s1, set)))
+	i = 0;
+	j = ft_strlen(s1) - 1;
+	while (judge_is_set(s1[i], set) == 1)
+		i++;
+	while ((judge_is_set(s1[j], set)) == 1)
+		j--;
+	trimed = (char *)malloc(sizeof(char) * (j - i + 1));
+	k = 0;
+	while (k < j - i + 1)
 	{
-		*s1_cpy = '\0';
-		s1--;
+		trimed[k] = s1[i + k];
+		k++;
 	}
+	trimed[k] = '\0';
 	return (trimed);
 }
 
-#include <stdio.h>
+// #include <stdio.h>
 
-int	main(void)
-{
-	char	*str;
-	char	*set;
+// int	main(void)
+// {
+// 	char	*str;
+// 	char	*set;
 
-	str = "@ @daodjai@djaod @";
-	set = "@ ";
-	printf("%s", ft_strtrim(str, set));
-}
+// 	str = "@ @abcde@12345 @";
+// 	set = "@ ";
+// 	printf("%s", ft_strtrim(str, set));
+// }
