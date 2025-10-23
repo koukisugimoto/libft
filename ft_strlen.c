@@ -6,11 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 02:33:23 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/16 02:54:34 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:29 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 size_t	ft_strlen(const char *str)
 {
@@ -18,7 +18,7 @@ size_t	ft_strlen(const char *str)
 
 	len = 0;
 	while (str[len] != '\0')
-		len ++;
+		len++;
 	return (len);
 }
 

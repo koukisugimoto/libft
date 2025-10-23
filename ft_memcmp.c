@@ -6,11 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 18:04:45 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/19 19:25:20 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:40:45 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {

@@ -6,9 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 21:38:57 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/20 01:39:55 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:48 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_tolower(int c)
 {

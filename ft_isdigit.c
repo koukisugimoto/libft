@@ -6,9 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 00:11:10 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/16 00:48:39 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:40:24 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isdigit(int c)
 {

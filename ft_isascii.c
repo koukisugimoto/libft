@@ -6,9 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 00:42:20 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/16 02:25:42 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:40:21 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isascii(int c)
 {

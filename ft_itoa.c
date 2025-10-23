@@ -6,12 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 05:00:58 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/22 06:31:06 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:40:37 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <limits.h>
-#include <stdlib.h>
+#include "libft.h"
 
 int	dig_count(int n)
 {

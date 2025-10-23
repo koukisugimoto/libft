@@ -6,14 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 19:13:46 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/21 16:35:31 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:45 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-
-size_t			ft_strlen(const char *str);
-size_t			ft_strlcpy(char *dest, const char *str, size_t size);
+#include "libft.h"
 
 static size_t	judge_min(size_t a, size_t b)
 {

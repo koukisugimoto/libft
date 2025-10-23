@@ -6,11 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 21:40:21 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/19 22:42:54 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:11 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 char	*ft_strchr(const char *str, int c)
 {

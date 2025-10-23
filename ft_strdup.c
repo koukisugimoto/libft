@@ -6,13 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 19:00:27 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/20 21:14:46 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:14 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-
-size_t	ft_strlen(const char *str);
+#include "libft.h"
 
 char	*ft_strdup(const char *s)
 {

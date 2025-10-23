@@ -6,9 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 00:55:49 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/16 02:30:46 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:40:32 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isprint(int c)
 {

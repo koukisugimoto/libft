@@ -6,13 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:09:31 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/22 00:48:35 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:42 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-
-size_t	ft_strlen(const char *str);
+#include "libft.h"
 
 int	judge_is_set(char const c, char const *set)
 {

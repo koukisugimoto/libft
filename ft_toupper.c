@@ -6,9 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 19:25:47 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/20 01:40:11 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:50 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_toupper(int c)
 {

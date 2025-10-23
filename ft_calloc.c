@@ -6,12 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 01:35:09 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/20 19:00:00 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:40:06 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdint.h>
-#include <stdlib.h>
+#include "libft.h"
 
 void	*calloc(size_t nmemb, size_t size)
 {

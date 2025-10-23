@@ -6,11 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 00:48:56 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/22 04:57:10 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:08 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 size_t	count_words(char const *s, char c)
 {

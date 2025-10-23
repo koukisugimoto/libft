@@ -6,9 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 23:13:39 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/22 04:45:07 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:39:49 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_atoi(const char *nptr)
 {

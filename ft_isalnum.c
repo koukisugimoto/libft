@@ -6,14 +6,16 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 02:56:42 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/16 03:02:06 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:40:14 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 int	ft_isalnum(int c)
 {
-	if (('a' <= c && c <= 'z') || ('A' <= c && c <= 'Z')
-		|| ('0' <= c && c <= '9'))
+	if (('a' <= c && c <= 'z') || ('A' <= c && c <= 'Z') || ('0' <= c
+			&& c <= '9'))
 		return (1);
 	return (0);
 }

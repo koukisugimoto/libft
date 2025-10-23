@@ -6,11 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 16:43:16 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/20 00:15:52 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:34 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 int	ft_strncmp(const char *s1, const char *s2, size_t num)
 {

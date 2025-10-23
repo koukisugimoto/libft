@@ -6,13 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 05:21:33 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/20 21:11:24 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:41:26 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-
-size_t	ft_strlen(const char *str);
+#include "libft.h"
 
 size_t	ft_strlcpy(char *dest, const char *str, size_t size)
 {
