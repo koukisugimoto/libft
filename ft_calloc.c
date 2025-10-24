@@ -6,13 +6,13 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 01:35:09 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:40:06 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:53:05 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*calloc(size_t nmemb, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
 	char	*arr;
 	size_t	index;

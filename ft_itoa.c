@@ -6,19 +6,17 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 05:00:58 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:40:37 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/25 01:40:44 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	dig_count(int n)
+int	dig_count(long int n)
 {
 	int	count;
 
 	count = 1;
-	if (n == INT_MIN)
-		return (11);
 	if (n < 0)
 	{
 		n *= -1;
@@ -32,32 +30,38 @@ int	dig_count(int n)
 	return (count);
 }
 
+void	fill_result(char *result, long num, int dig, int sign)
+{
+	while (dig--)
+	{
+		if (sign == 1 && dig == 0)
+			break ;
+		result[dig] = num % 10 + '0';
+		num /= 10;
+	}
+}
+
 char	*ft_itoa(int n)
 {
 	char	*result;
 	int		dig;
 	int		sign;
+	long	num;
 
-	dig = dig_count(n);
+	num = (long)n;
+	sign = 0;
+	dig = dig_count(num);
 	result = malloc(sizeof(char) * (dig + 1));
 	if (!result)
 		return (NULL);
-	result[dig + 1] = '\0';
-	if (n == INT_MIN)
-		return ("-2147483648");
-	if (n < 0)
+	result[dig] = '\0';
+	if (num < 0)
 	{
-		n *= -1;
+		num *= -1;
 		sign = 1;
 		result[0] = '-';
 	}
-	while (dig--)
-	{
-		if (sign == 1 && dig == 0)
-			break ;
-		result[dig] = n % 10 + '0';
-		n /= 10;
-	}
+	fill_result(result, num, dig, sign);
 	return (result);
 }
 
@@ -67,6 +71,7 @@ char	*ft_itoa(int n)
 // {
 // 	int	n;
 
-// 	n = INT_MAX;
+// 	n = INT_MIN;
+// 	printf("%d\n", dig_count(n));
 // 	printf("%s", ft_itoa(n));
 // }

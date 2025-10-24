@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 21:38:57 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:41:48 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/23 20:59:50 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ int	ft_tolower(int c)
 	unsigned char	u_c;
 
 	u_c = (unsigned char)c;
-	if ('A' < u_c && u_c < 'Z')
+	if ('A' <= u_c && u_c <= 'Z')
 		u_c = u_c + ('a' - 'A');
 	return ((int)u_c);
 }

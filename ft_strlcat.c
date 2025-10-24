@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 17:45:07 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:41:23 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/25 03:58:46 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,27 @@
 
 size_t	ft_strlcat(char *dest, const char *src, size_t size)
 {
-	size_t	sum_len;
+	size_t	dest_len;
+	size_t	src_len;
+	size_t	i;
+	size_t	j;
 
-	sum_len = ft_strlen(dest) + ft_strlen(src);
-	while (*dest)
-		dest++;
-	while (size--)
-		*dest++ = *src++;
-	*dest = '\0';
-	return (sum_len);
+	dest_len = 0;
+	while (dest_len < size && dest[dest_len] != '\0')
+		dest_len++;
+	src_len = ft_strlen(src);
+	if (dest_len >= size)
+		return (size + src_len);
+	i = dest_len;
+	j = 0;
+	while (src[j] != '\0' && i < size - 1)
+	{
+		dest[i] = src[j];
+		i++;
+		j++;
+	}
+	dest[i] = '\0';
+	return (dest_len + src_len);
 }
 
 // #include <stdio.h>

@@ -3,10 +3,11 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
+/*   By: kosugimo <kosugimo@student.42tokyo.endp>     +#+  +:+
+	+#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:09:31 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:41:42 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/25 01:54:48 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,24 +27,29 @@ int	judge_is_set(char const c, char const *set)
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	char	*trimed;
+	size_t	start;
+	size_t	end;
 	size_t	i;
-	size_t	j;
-	size_t	k;
 
+	if (!s1 || !set)
+		return (NULL);
+	start = 0;
+	while (s1[start] && judge_is_set(s1[start], set))
+		start++;
+	end = ft_strlen(s1);
+	while (end > start && judge_is_set(s1[end - 1], set))
+		end--;
+	trimed = (char *)malloc(sizeof(char) * (end - start + 1));
+	if (!trimed)
+		return (NULL);
 	i = 0;
-	j = ft_strlen(s1) - 1;
-	while (judge_is_set(s1[i], set) == 1)
-		i++;
-	while ((judge_is_set(s1[j], set)) == 1)
-		j--;
-	trimed = (char *)malloc(sizeof(char) * (j - i + 1));
-	k = 0;
-	while (k < j - i + 1)
+	while (start < end)
 	{
-		trimed[k] = s1[i + k];
-		k++;
+		trimed[i] = s1[start];
+		i++;
+		start++;
 	}
-	trimed[k] = '\0';
+	trimed[i] = '\0';
 	return (trimed);
 }
 
