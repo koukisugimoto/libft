@@ -6,13 +6,13 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 19:13:46 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/27 17:22:24 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/27 17:22:53 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static static size_t	judge_min(size_t a, size_t b)
+static size_t	judge_min(size_t a, size_t b)
 {
 	if (a < b)
 		return (a);
