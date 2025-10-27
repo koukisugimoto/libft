@@ -6,17 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 07:38:48 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:41:16 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/26 01:44:57 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-void	ft_bone(unsigned int n, char *s)
-{
-	(void)n;
-	*s = '1';
-}
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {

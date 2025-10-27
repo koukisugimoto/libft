@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 01:35:09 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:53:05 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/26 01:33:37 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,11 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	char	*arr;
 	size_t	index;
 
+	if (size == 0)
+	{
+		arr = malloc(0);
+		return (arr);
+	}
 	if (size != 0 && SIZE_MAX / size < nmemb)
 		return (NULL);
 	arr = (char *)malloc(sizeof(char) * (nmemb * size));

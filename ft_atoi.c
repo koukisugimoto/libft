@@ -6,12 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 23:13:39 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/24 23:10:53 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/26 01:44:12 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 int	ft_atoi(const char *nptr)
 {
@@ -37,6 +36,7 @@ int	ft_atoi(const char *nptr)
 	}
 	return (res * sign);
 }
+// #include <stdio.h>
 
 // int	main(void)
 // {

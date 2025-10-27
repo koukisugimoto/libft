@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 00:48:56 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:41:08 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/26 05:51:28 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,6 +71,8 @@ char	**ft_split(char const *s, char c)
 	size_t	count;
 	char	**splited;
 
+	if (!s)
+		return (NULL);
 	splited = malloc(sizeof(char *) * (count_words(s, c) + 1));
 	if (!splited)
 		return (NULL);
@@ -80,19 +82,16 @@ char	**ft_split(char const *s, char c)
 	{
 		while (s[index] && s[index] == c)
 			index++;
-		if (s[index])
-			start = index;
+		start = index;
 		while (s[index] && s[index] != c)
 			index++;
 		splited[count] = word_dup(s, start, index);
 		if (!splited[count])
 			return (free_all(splited, count));
 	}
-	splited[count + 1] = NULL;
+	splited[count] = NULL;
 	return (splited);
 }
-
-// #include <stdio.h>
 
 // int	main(void)
 // {
