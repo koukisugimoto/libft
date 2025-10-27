@@ -6,13 +6,13 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 00:48:56 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/26 05:51:28 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/27 17:20:54 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	count_words(char const *s, char c)
+static size_t	count_words(char const *s, char c)
 {
 	size_t	index;
 	size_t	count;
@@ -31,7 +31,7 @@ size_t	count_words(char const *s, char c)
 	return (count);
 }
 
-char	*word_dup(char const *s, size_t start, size_t end)
+static char	*word_dup(char const *s, size_t start, size_t end)
 {
 	char	*result;
 	int		index;
@@ -50,7 +50,7 @@ char	*word_dup(char const *s, size_t start, size_t end)
 	return (result);
 }
 
-char	**free_all(char **s, size_t size)
+static char	**free_all(char **s, size_t size)
 {
 	size_t	index;
 

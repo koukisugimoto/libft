@@ -13,7 +13,7 @@
 
 #include "libft.h"
 
-int	judge_is_set(char const c, char const *set)
+static int	judge_is_set(char const c, char const *set)
 {
 	while (*set)
 	{

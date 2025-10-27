@@ -6,24 +6,11 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 07:12:40 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:41:31 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/27 17:21:34 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-char	ft_c_toupper(char c)
-{
-	if ('a' < c && c < 'z')
-		c = c - ('a' - 'A');
-	return (c);
-}
-
-char	my_toupper(unsigned int i, char c)
-{
-	(void)i;
-	return (ft_c_toupper(c));
-}
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {

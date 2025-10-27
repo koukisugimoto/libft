@@ -6,13 +6,13 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 05:00:58 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/25 01:40:44 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/27 17:20:34 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	dig_count(long int n)
+static int	dig_count(long int n)
 {
 	int	count;
 
@@ -30,7 +30,7 @@ int	dig_count(long int n)
 	return (count);
 }
 
-void	fill_result(char *result, long num, int dig, int sign)
+static void	fill_result(char *result, long num, int dig, int sign)
 {
 	while (dig--)
 	{

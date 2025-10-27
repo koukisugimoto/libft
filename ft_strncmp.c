@@ -6,7 +6,7 @@
 /*   By: kosugimo <kosugimo@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 16:43:16 by kosugimo          #+#    #+#             */
-/*   Updated: 2025/10/23 20:41:34 by kosugimo         ###   ########.fr       */
+/*   Updated: 2025/10/27 17:22:07 by kosugimo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,56 +35,54 @@ int	ft_strncmp(const char *s1, const char *s2, size_t num)
 // 	char	str3[16] = "ABcd";
 
 // 	// 文字列"ABCDE"と"ABCDE"を比較
-// 	if (ft_strncmp(str1, str2, 3) == 0) // 同じ文字列の場合
+// 	if (ft_strncmp(str1, str2, 3) == 0)
 // 	{
 // 		printf("%sと%sは同じ文字列です。\n", str1, str2);
 // 	}
-// 	else // 異なる文字列の場合
+// 	else
 // 	{
 // 		printf("%sと%sは異なる文字列です。\n", str1, str2);
 // 	}
 // 	// 本家文字列"ABCDE"と"ABCDE"を比較
-// 	if (strncmp(str1, str2, 3) == 0) // 同じ文字列の場合
+// 	if (strncmp(str1, str2, 3) == 0)
 // 	{
 // 		printf("%sと%sは同じ文字列です。\n", str1, str2);
 // 	}
-// 	else // 異なる文字列の場合
+// 	else
 // 	{
 // 		printf("%sと%sは異なる文字列です。\n", str1, str2);
 // 	}
 // 	// 文字列"ABCDE"と"ABcd"を比較
-// 	if (ft_strncmp(str1, str3, 2) == 0) // 同じ文字列の場合
+// 	if (ft_strncmp(str1, str3, 2) == 0)
 // 	{
 // 		printf("%sと%sは同じ文字列です。\n", str1, str3);
 // 	}
-// 	else // 異なる文字列の場合
+// 	else
 // 	{
 // 		printf("%sと%sは異なる文字列です。\n", str1, str3);
 // 	}
-// 	// 本家文字列"ABCDE"と"ABcd"を比較
-// 	if (strncmp(str1, str3, 2) == 0) // 同じ文字列の場合
+// 	if (strncmp(str1, str3, 2) == 0)
 // 	{
 // 		printf("%sと%sは同じ文字列です。\n", str1, str3);
 // 	}
-// 	else // 異なる文字列の場合
+// 	else
 // 	{
 // 		printf("%sと%sは異なる文字列です。\n", str1, str3);
 // 	}
-// 	// 文字列"ABCDE"と"ABcd"の2バイト目まで比較
-// 	if (ft_strncmp(str1, str3, 2) == 0) // 2バイト目まで同じ文字列の場合
+
+// 	if (ft_strncmp(str1, str3, 2) == 0)
 // 	{
 // 		printf("%sと%sは同じ文字列です。\n", str1, str3);
 // 	}
-// 	else // 2バイト目まで異なる文字列の場合
+// 	else // 2バイ
 // 	{
 // 		printf("%sと%sは2バイト目まで同じ文字列です。\n", str1, str3);
 // 	}
-// 	// 本家文字列"ABCDE"と"ABcd"の2バイト目まで比較
-// 	if (strncmp(str1, str3, 2) == 0) // 2バイト目まで同じ文字列の場合
+// 	if (strncmp(str1, str3, 2) == 0) // 2バイ
 // 	{
 // 		printf("%sと%sは同じ文字列です。\n", str1, str3);
 // 	}
-// 	else // 2バイト目まで異なる文字列の場合
+// 	else // 2バイ
 // 	{
 // 		printf("%sと%sは2バイト目まで同じ文字列です。\n", str1, str3);
 // 	}
